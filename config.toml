@@ -1,0 +1,31 @@
+baseURL = 'https://blog.ghaering.de/'
+languageCode = 'en-us'
+title = 'Gerhard Häring'
+theme = 'PaperMod'
+
+[params]
+  author = 'Gerhard Häring'
+  description = 'Personal blog of Gerhard Häring'
+
+  [params.homeInfoParams]
+    Title = "Gerhard Häring's Blog"
+    Content = "Welcome to my personal blog"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/ghaering"
+
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 10
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
